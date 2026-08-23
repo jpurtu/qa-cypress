@@ -9,9 +9,12 @@
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^26.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
     "cypress": "^15.21.0"
   },
   "allowScripts": {
-    "cypress@15.21.0": true
+    "cypress@15.21.0": true,
+    "esbuild@0.28.2": true
   }
 }
